@@ -167,3 +167,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\run-tests.ps1
 ## 许可
 
 个人自用项目，未附许可协议。
+
+## 来历
+
+前身是作者本人在 2026-11-10 提供的 `dsh-session-delete` v1.0.0。经代码审查后重写为 `dsh-session-prune`：宿主侧重写、客户端改名并补强提示、安装脚本重做，修掉 6 个问题（GET 可触发删除、CSRF、提示语等）。作者：Shane-QS。

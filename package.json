@@ -48,5 +48,11 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "license": "MIT",
+  "author": "Shane-QS",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shane-QS/dsh-session-prune.git"
   }
 }
